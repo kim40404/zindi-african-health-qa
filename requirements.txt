@@ -1,0 +1,5 @@
+ollama
+pandas
+rouge-score
+tqdm
+langdetect

@@ -1,0 +1,15 @@
+# Environments
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Data and Checkpoints
+data/
+submissions/
+*.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
